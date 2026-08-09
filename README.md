@@ -57,10 +57,22 @@ git clone https://github.com/r0ses1r-dev/BirdSight .claude/skills/BirdSight
 
 **第 1 步** — 申请免费 API key 👉 [ebird.org/api/keygen](https://ebird.org/api/keygen)（不过期，限非商业用途）
 
-**第 2 步** — 把 key 交给 AI 助手，或设置环境变量：
+**第 2 步** — 提供 API key。按使用方式选择其一：
+
+| 使用方式 | 做法 |
+|----------|------|
+| 🧑‍💻 用 AI 助手提问（skill 主用途） | 直接把 key 告诉助手（如「我的 key 是 `xxxx`」），助手会在本次会话内使用，不落盘、不过期 |
+| 🔧 CLI 一次性查询 | 用脚本自带的 `--key` 参数，用完即弃，不污染环境：`python scripts/ebird.py obs CN-11 --key 你的key` |
+| 💾 CLI 长期使用 | 写入环境变量（永久生效） |
 
 ```bash
-export EBIRD_API_KEY=yourkey
+# PowerShell（永久，写入当前用户环境变量）
+setx EBIRD_API_KEY "你的key"
+```
+
+```bash
+# bash（永久，追加到 ~/.bashrc）
+echo 'export EBIRD_API_KEY=你的key' >> ~/.bashrc && source ~/.bashrc
 ```
 
 **第 3 步** — 直接用自然语言提问：
