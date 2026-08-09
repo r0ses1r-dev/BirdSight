@@ -1,0 +1,17 @@
+# API keys — never commit these
+*.key
+.env
+.env.local
+EBIRD_API_KEY*
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
