@@ -1,5 +1,5 @@
 ---
-name: ebird
+name: birdsight
 description: 查询康奈尔 eBird API v2 的观鸟数据——地区/坐标附近最近观察、稀有鸟种、某物种近期记录、热点(hotspot)、区域、分类名录与统计。触发词：ebird、eBird、观鸟、birding、鸟种、稀有鸟、recent sighting、hotspot、鸟类分类、regional checklist。Ask about birds, birding, recent sightings, rarities, hotspots, or eBird taxonomy — query the Cornell eBird API v2.
 ---
 
