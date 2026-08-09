@@ -9,7 +9,7 @@
 - **`scripts/ebird.py`**：修复 `obs-species CN-11 --species plured1` 被 `min_args=2` 误拦的缺陷（P0）
 - **`references/limits.md` → `limitations.md`**：修复 `SKILL.md` / `README.md` 的断裂引用
 - **`references/china-regions.md`**：移除错误的 `CN-71` / `CN-91` / `CN-92`，更正为 eBird 顶级代码 `TW` / `HK` / `MO`（中国台湾 / 中国香港 / 中国澳门）
-- **`README.md`**：安装目录改为 `skills/ebird`，与 frontmatter `name: ebird` 保持一致
+- **`README.md`**：安装目录统一为 `skills/BirdSight`（与仓库同名，便于辨认）；frontmatter `name: ebird` 为 skill 内部标识，无需与目录名一致
 
 ### ✨ Added
 

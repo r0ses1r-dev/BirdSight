@@ -30,7 +30,7 @@
 |---|------|------|
 | 2 | **参考文件索引指向不存在的文件**：`SKILL.md` 与 `README.md` 均写 `references/limitations.md`，实际文件名为 `limits.md` | 统一更名为 `limitations.md`；新增自动化检查防回退 |
 | 3 | **中国地区代码表含错误代码**：v1 列出 `CN-71 台湾`、`CN-91 香港`、`CN-92 澳门`；eBird 实际将中国台湾、中国香港、中国澳门作为顶级区域代码 **`TW` / `HK` / `MO`**，`subnational1/CN` 实测 31 条为中国大陆省级行政区 | 更正为独立小节，明确顶级代码用法 |
-| 4 | **安装目录与 skill name 不一致**：frontmatter `name: ebird`，安装示例却 clone 到 `skills/BirdSight`（宿主约定 name 须小写且与目录同名） | 安装示例改为 `skills/ebird` 并加注说明 |
+| 4 | **安装目录与仓库名不一致**：安装示例 clone 到 `skills/BirdSight`，与仓库名一致即可；frontmatter `name: ebird` 是 skill 内部触发标识，无需与目录同名 | 安装示例统一为 `skills/BirdSight` 并加注说明 |
 
 ### P2 — 健壮性增强（scripts/ebird.py）
 

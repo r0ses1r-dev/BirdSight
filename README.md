@@ -42,14 +42,14 @@
 
 ```bash
 # 用户级（所有项目可用）
-git clone https://github.com/r0ses1r-dev/BirdSight ~/.claude/skills/ebird
+git clone https://github.com/r0ses1r-dev/BirdSight ~/.claude/skills/BirdSight
 
 # 或项目级
-git clone https://github.com/r0ses1r-dev/BirdSight .claude/skills/ebird
+git clone https://github.com/r0ses1r-dev/BirdSight .claude/skills/BirdSight
 ```
 
-> [!IMPORTANT]
-> 目标目录名必须叫 **`ebird`**，与 `SKILL.md` frontmatter 的 `name: ebird` 一致（skill 宿主工具约定：name 仅限小写字母/数字/连字符且须与目录同名）。`~/.claude/skills` 是宿主工具自身约定的路径，与 BirdSight 无品牌关联。
+> [!NOTE]
+> 目录名用 **`BirdSight`** 即可（与仓库同名，更易辨认）。`~/.claude/skills` 是宿主工具自身约定的路径，与 BirdSight 无品牌关联。
 
 重启 AI 助手即完成注册。触发词：`ebird`、`观鸟`、`birding`、`稀有鸟`、`hotspot`…
 
